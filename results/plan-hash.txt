@@ -1,0 +1,5 @@
+plan_sha256=b807a5b22508f1b9cf2f486fbcb1b5fdb8279fe5e4e7ca061b20be2b38fbe7fa
+plan_commit=5fbb0fd460505cc253d15e5be9441ed636f76605
+tx=0xb9c9abddcfa99339f5ba5728deb3c958492ad01f67d4b79bce5fd13a83196688
+explorer=https://testnet-explorer.rayls.com/tx/0xb9c9abddcfa99339f5ba5728deb3c958492ad01f67d4b79bce5fd13a83196688
+utc=2026-12-04T19:26:10Z
