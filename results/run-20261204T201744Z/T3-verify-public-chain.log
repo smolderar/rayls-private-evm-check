@@ -1,0 +1,125 @@
+
+______            _      
+| ___ \          | |     
+| |_/ /__ _ _   _| |___  
+|    // _` | | | | / __| 
+| |\ \ (_| | |_| | \__ \ 
+\_| \_\__,_|\__, |_|___/ 
+             __/ |       
+            |___/        
+>> [1/8] Reading PUBLIC_CHAIN_ID from contracts container
+    public chain id: 7295799
+>> [2/8] Registering deployer as a user (idempotent)
+>> [3/8] Approving the user
+    deployer registration confirmed on-chain (approved address pair on PN A)
+>> [4/8] Deploying DEMO_F71202 ERC20 on PN A
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.22s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.23s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [20:21:13] Token Deployed At Address 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+ i [20:21:13] Stored TOKEN_DEMO_F71202_ADDRESS=0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc in /parfin/rayls-privacy-contracts/.env
+ i [20:21:13] Next step — register the token:
+ i [20:21:13] npx hardhat tokens:register --pn A --token-address 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+    deployed DEMO_F71202 at 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+>> [5/8] Registering token in the PN token registry (tokens:register)
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.21s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.22s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [20:21:21] ✅ Token successfully registered on TokenRegistry!
+ i [20:21:21] 📄 Transaction Hash: 0x3076ebb3fb7d868b9cf439f0e60b2ed66fb4c55cc23c21ef5d84dfec1ff9188b
+ i [20:21:21] 🏪 Private Address: 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+ i [20:21:21] 📛 Token Name: DEMO_F71202
+ i [20:21:21] 🔤 Token Symbol: DEMO_F71202
+ i [20:21:21] 📊 Token Standard: erc20 (1)
+ i [20:21:21] ✅ Token Exists: true
+>> [6/8] Authorizing token and submitting it to the public chain
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.21s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.23s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [20:21:27] ✅ Token status successfully updated!
+ i [20:21:27] 📄 Transaction Hash: 0x2f4d524cc4e708d9756a3b04797e0e6afd5c87be1a19ad37e3f5b8763bc211ca
+ i [20:21:27] 🏪 Token Address: 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+ i [20:21:27] 📛 Token Name: DEMO_F71202 (DEMO_F71202)
+ i [20:21:27] ⏰ Updated: 2026-12-04T20:21:18.000Z
+ i [20:21:27] 
+ i [20:21:27] 🚀 Token is now AUTHORIZED on the Privacy Node.
+ i [20:21:27] ℹ️  Nothing is cross-chain yet — no hub or public-chain action is triggered automatically.
+ i [20:21:27] 📋 Next, depending on the use case (the two paths are independent — pick either or both):
+ i [20:21:27]    • Private cross-chain (PN <-> PNH): `submitTokenToHub`, then the PNH operator approves via `tokens:approve-hub`.
+ i [20:21:27]      $ npx hardhat submitTokenToHub --pn A --token-address 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+ i [20:21:27]    • Public-chain bridging: `submitTokenToPublicChain`, then the relayer deploys on the public chain.
+ i [20:21:27]      $ npx hardhat submitTokenToPublicChain --pn A --token-address 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+Minting token DEMO_F71202 to address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h✅ Minted token DEMO_F71202 to address 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.21s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.23s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [20:21:39] ✅ Token submitted to the public chain!
+ i [20:21:39] 📄 Transaction Hash: 0x21d417048f6d9105e0c0c2c6d9e4dbdd77744718010ae2d1f35f92a9cc5c366e
+ i [20:21:39] 🏪 Private Address: 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+ i [20:21:39] 📛 Token Name: DEMO_F71202 (DEMO_F71202)
+ i [20:21:39] 📊 publicChainStatus is now PENDING_DEPLOYMENT (1)
+ i [20:21:39] 
+ i [20:21:39] 📋 Next step (public-chain path):
+ i [20:21:39] The relayer deploys the token on the public chain and calls updatePublicTokenAddress,
+ i [20:21:39] which sets publicChainStatus = DEPLOYED (2). Only then is the token bridgeable
+ i [20:21:39] (isTokenActiveForPublicChain == true) and usable for public-chain transfers.
+>> [7/8] Waiting for relayer to deploy the public-chain mirror
+    public mirror at 0xDA15C11334395EC15538422d70987Ba883F52F80
+>> [8/8] Bridging 100 DEMO to the public chain
+🔨 Running forge build...
+
+⏱️  Compilation Timing Summary:
+   1. Forge build:           0.22s (no changes)
+   2. Artifact conversion:   skipped (cached)
+   3. TypeChain generation:  skipped (cached)
+   ────────────────────────────────────
+   Total:                    0.24s
+
+[?25l[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G-[1G\[1G|[1G/[1G[?25h i [20:21:53] ✅ Token successfully sent to public chain!
+ i [20:21:53] 📄 Transaction Hash: 0x1c52debc944a43d76e99355945a859d3d4c8d0bec62ee24dc5d10ea443aadb73
+ i [20:21:53] 🪙 Token Address: 0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+ i [20:21:53] 💰 Amount: 100000000000000000000
+ i [20:21:53] 🌐 From PN: A
+ i [20:21:53] 📍 To Address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+ i [20:21:53] ⛓️  To Chain ID: 7295799
+ i [20:21:53] 
+ i [20:21:53] 📋 Next steps:
+ i [20:21:53] • Relayers will detect the bridge event
+ i [20:21:53] • Tokens will be minted on the target public chain
+ i [20:21:53] • Check the destination address on the public chain for received tokens
+   Polling destination balance on the public chain
+
+================================================================
+  Public-chain bridge verified end-to-end
+================================================================
+  Token symbol:           DEMO_F71202
+  Privacy-node token:     0x96F3Ce39Ad2BfDCf92C0F6E2C2CAbF83874660Fc
+  Public-chain token:     0xDA15C11334395EC15538422d70987Ba883F52F80
+  Recipient address:      0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+  Public chain id:        7295799
+  Final balance (wei):    100000000000000000000

@@ -1,0 +1,9 @@
+[2026-12-04T20:17:51Z] T0 rayls init (Sovereign bridged to rayls-testnet, hub-less default)
+[2026-12-04T20:20:29Z] T0 waiting for contracts (healthy), kos-a and pubrelayer-a (running), max 5 min
+[2026-12-04T20:20:50Z] T1 Sovereign chain facts
+[2026-12-04T20:20:50Z] T3 rayls verify public-chain (official end-to-end bridge test, 100 DEMO)
+[2026-12-04T20:22:01Z] T2/T4 fresh unregistered account on the Sovereign
+[2026-12-04T20:22:41Z] T5 registered account teleports 10 DEMO to the test wallet on the public chain
+[2026-12-04T20:22:52Z] T6 test wallet burns 4 DEMO on the public chain to unlock them on the Sovereign
+[2026-12-04T20:22:59Z] T7 Sovereign transactions looked up on the public chain (expected: not found)
+[2026-12-04T20:23:22Z] done

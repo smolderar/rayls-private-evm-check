@@ -1,0 +1,25 @@
+pubrelayer-a-1  | 2026-12-04T20:20:29.661166047Z 20:20:29 2026-12-04 app/public-relayer/cmd/run/run.go:108 INFO Running database migrations | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991582326Z 20:20:29 2026-12-04 app/public-relayer/cmd/run/run.go:182 INFO Public relayer service starting... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991603540Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:125 INFO Starting Health Check | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991605466Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:130 INFO Starting Public Listener... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991606861Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:135 INFO Starting Private Listener... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991614063Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:140 INFO Starting Public Generator Service... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991615467Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:145 INFO Starting Private Generator Service... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991616811Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:150 INFO Starting Deployer Service... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991618018Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:155 INFO Starting publicchain Result Router... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.991619046Z 20:20:29 2026-12-04 app/public-relayer/app/public-relayer.go:160 INFO Starting privatechain Result Router... | 
+pubrelayer-a-1  | 2026-12-04T20:20:29.992076781Z 20:20:29 2026-12-04 app/resultrouter/router.go:93 INFO resultrouter started |  identity="privatechain" 
+pubrelayer-a-1  | 2026-12-04T20:20:29.992085601Z 20:20:29 2026-12-04 app/resultrouter/router.go:93 INFO resultrouter started |  identity="publicchain" 
+pubrelayer-a-1  | 2026-12-04T20:21:39.472785880Z 20:21:39 2026-12-04 app/public-relayer/service/deployer.go:140 INFO Successfully deployed token |  name="DEMO_F71202" 
+pubrelayer-a-1  | 2026-12-04T20:21:40.559527568Z 20:21:40 2026-12-04 app/contractclient/accessmanager.go:60 INFO Submitted GrantRole(AUTHORIZED_SENDER) transaction |  tokenAddress="0xDA15C11334395EC15538422d70987Ba883F52F80" 
+pubrelayer-a-1  | 2026-12-04T20:21:43.989884373Z 20:21:43 2026-12-04 app/contractclient/accessmanager.go:70 INFO GrantRole(AUTHORIZED_SENDER) transaction confirmed |  txHash="0x6537c88546f6e37a38d6e31cc9446408ad6189cba9acd38d5a36beddce9ef483"  tokenAddress="0xDA15C11334395EC15538422d70987Ba883F52F80" 
+pubrelayer-a-1  | 2026-12-04T20:21:43.989901829Z 20:21:43 2026-12-04 app/public-relayer/service/deployer.go:171 INFO Successfully granted AUTHORIZED_SENDER to token |  name="DEMO_F71202"  publicAddress="0xDA15C11334395EC15538422d70987Ba883F52F80" 
+pubrelayer-a-1  | 2026-12-04T20:21:49.994688988Z 20:21:49 2026-12-04 app/public-relayer/handler/handler.go:114 INFO Pushed messages to queue |  COUNT=1 
+pubrelayer-a-1  | 2026-12-04T20:21:50.991411642Z 20:21:50 2026-12-04 app/public-relayer/service/generator.go:165 INFO Successfully published a batch of forward messages |  count=1 
+pubrelayer-a-1  | 2026-12-04T20:21:54.992379766Z 20:21:54 2026-12-04 app/public-relayer/service/generator.go:254 INFO Received results for forward messages |  successful=1  failed=0 
+pubrelayer-a-1  | 2026-12-04T20:22:47.994839402Z 20:22:47 2026-12-04 app/public-relayer/handler/handler.go:114 INFO Pushed messages to queue |  COUNT=1 
+pubrelayer-a-1  | 2026-12-04T20:22:48.990033752Z 20:22:48 2026-12-04 app/public-relayer/service/generator.go:165 INFO Successfully published a batch of forward messages |  count=1 
+pubrelayer-a-1  | 2026-12-04T20:22:52.992569196Z 20:22:52 2026-12-04 app/public-relayer/service/generator.go:254 INFO Received results for forward messages |  successful=1  failed=0 
+pubrelayer-a-1  | 2026-12-04T20:22:55.331705461Z 20:22:55 2026-12-04 app/public-relayer/handler/handler.go:114 INFO Pushed messages to queue |  COUNT=1 
+pubrelayer-a-1  | 2026-12-04T20:22:55.990066231Z 20:22:55 2026-12-04 app/public-relayer/service/generator.go:165 INFO Successfully published a batch of forward messages |  count=1 
+pubrelayer-a-1  | 2026-12-04T20:22:58.993045873Z 20:22:58 2026-12-04 app/public-relayer/service/generator.go:254 INFO Received results for forward messages |  successful=1  failed=0 
