@@ -139,7 +139,8 @@ cast call "$TOKEN" 'teleportToPublicChain(address,uint256,uint256)(bool)' "$R" 1
   --from "$R" --rpc-url "$SOV" > "$OUT/T4-unregistered-call.txt" 2>&1
 result T4_call_exit "$?"
 result T4_expected_error_selector "$(cast sig 'RaylsApp__UserNotRegistered(address)')"
-result T4_call_revert_data "$(grep -oiE '0x4c1db902[0-9a-f]*' "$OUT/T4-unregistered-call.txt" | head -1)"
+result T4_governance_error_selector "$(cast sig 'RNUserGovernanceV1__PrivateAddressNotMapped()')"
+result T4_call_revert_data "$(grep -oE 'data: "0x[0-9a-fA-F]+' "$OUT/T4-unregistered-call.txt" | grep -oE '0x[0-9a-fA-F]+' | head -1)"
 cast send "$TOKEN" 'teleportToPublicChain(address,uint256,uint256)' "$R" 1000000000000000000 "$PUBID" \
   --private-key "$RPK" --rpc-url "$SOV" --legacy --gas-price 0 --gas-limit 500000 --json \
   2> "$OUT/T4-unregistered-tx.err" | unwrap > "$OUT/T4-unregistered-tx.json"

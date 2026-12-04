@@ -30,6 +30,14 @@ PLAN.md is unchanged. Only the script was fixed:
 - T1 base fee and the T7 block scan now read blocks with a raw `eth_getBlockByNumber` call, for the same reason.
 - The start-up wait now treats `kos-a` and `pubrelayer-a` as ready when they are running, because they have no Docker healthcheck. Before, it always waited the full 20 minutes.
 
+## Run notes
+
+- `run-20261204T201744Z`, T4: the unregistered account was stopped as planned.
+  - The transaction failed on the Sovereign (status `0x0`); nothing was locked and nothing was minted on the public chain.
+  - The revert code was `0x7c5e32d0` = `RNUserGovernanceV1__PrivateAddressNotMapped()`, not the `RaylsApp__UserNotRegistered` named in PLAN.md.
+  - Reason: the `onlyRegisteredUsers` modifier asks the user-governance contract first, and that contract reverts for an address that was never mapped. `RaylsApp__UserNotRegistered` is only reached for an address that is mapped but not approved. Source: [RaylsApp.sol](https://github.com/raylsnetwork/rayls-sovereign-contracts/blob/main/src/rayls-protocol-sdk/RaylsApp.sol) (`onlyRegisteredUsers`) and [RNUserGovernanceV1.sol](https://github.com/raylsnetwork/rayls-sovereign-contracts/blob/main/src/rayls-node/rayls-privacy-node/RNUserGovernanceV1.sol) (`checkUserIsApprovedByPrivateAddress`).
+  - The script now records whatever revert data comes back.
+
 ## Scope
 
 This is the CLI's single-host demo stack, not a production deployment. See "What this does not test" in [PLAN.md](PLAN.md).
