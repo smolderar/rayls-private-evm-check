@@ -1,0 +1,4 @@
+Error: parser error:
+
+^
+expected hex digits or the `0x` prefix for an empty hex string
