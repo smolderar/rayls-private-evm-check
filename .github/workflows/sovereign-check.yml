@@ -78,6 +78,28 @@ jobs:
         if: always() && inputs.mode == 'full-run'
         run: cd "$HOME/rayls-stack" 2>/dev/null && rayls down -v -y || true
 
+      - name: Re-derive results, tamper test, manifest
+        if: always() && inputs.mode == 'full-run'
+        run: |
+          set -uo pipefail
+          CUR="${RUN_ID:-none}"
+          if [ -d "results/$CUR" ]; then
+            python3 -I scripts/check_results.py "results/$CUR" > "results/$CUR/check.txt" 2>&1 || true
+          fi
+          # Manifest for the new run, and for any earlier run that has none yet
+          for D in results/run-*; do
+            if [ "$(basename "$D")" = "$CUR" ] || [ ! -f "$D/SHA256SUMS" ]; then
+              (cd "$D" && sha256sum $(ls | grep -vx SHA256SUMS) > SHA256SUMS)
+            fi
+          done
+          if [ -d "results/$CUR" ]; then
+            bash scripts/tamper_test.sh "results/$CUR" > "results/$CUR/tamper-test.txt" 2>&1 || true
+            (cd "results/$CUR" && sha256sum $(ls | grep -vx SHA256SUMS) > SHA256SUMS)
+          fi
+          python3 -I scripts/check_results.py > results/CHECK-REPORT.txt 2>&1 || true
+          for D in results/run-*; do bash scripts/tamper_test.sh "$D"; echo; done > results/TAMPER-TEST.txt 2>&1 || true
+          cat results/CHECK-REPORT.txt results/TAMPER-TEST.txt
+
       - name: Secret scan and commit results
         if: always()
         env:
