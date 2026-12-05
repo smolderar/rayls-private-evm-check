@@ -1,0 +1,431 @@
+contracts-1  | 2026-12-05T18:41:24.160134672Z grep: /parfin/rayls-privacy-contracts/.env: No such file or directory
+contracts-1  | 2026-12-05T18:41:24.161053790Z Pre-compiling contracts (one-time — all deployments will use cache)...
+contracts-1  | 2026-12-05T18:41:24.180435633Z Deployment healthcheck running...
+contracts-1  | 2026-12-05T18:41:25.895222116Z 🔨 Running forge build...
+contracts-1  | 2026-12-05T18:41:26.119086592Z 
+contracts-1  | 2026-12-05T18:41:26.119114245Z ⏱️  Compilation Timing Summary:
+contracts-1  | 2026-12-05T18:41:26.119117096Z    1. Forge build:           0.21s (no changes)
+contracts-1  | 2026-12-05T18:41:26.119118497Z    2. Artifact conversion:   skipped (cached)
+contracts-1  | 2026-12-05T18:41:26.119131990Z    3. TypeChain generation:  skipped (cached)
+contracts-1  | 2026-12-05T18:41:26.119133607Z    ────────────────────────────────────
+contracts-1  | 2026-12-05T18:41:26.119135367Z    Total:                    0.22s
+contracts-1  | 2026-12-05T18:41:26.119137152Z 
+contracts-1  | 2026-12-05T18:41:26.131621767Z npm notice
+contracts-1  | 2026-12-05T18:41:26.131639113Z npm notice New major version of npm available! 10.9.8 -> 12.2.3
+contracts-1  | 2026-12-05T18:41:26.131641012Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+contracts-1  | 2026-12-05T18:41:26.131642067Z npm notice To update run: npm install -g npm@12.2.3
+contracts-1  | 2026-12-05T18:41:26.131643326Z npm notice
+contracts-1  | 2026-12-05T18:41:26.153951151Z 🔍 Static audit: deploy-script selectors against current ABIs...
+contracts-1  | 2026-12-05T18:41:28.282107111Z 
+contracts-1  | 2026-12-05T18:41:28.282138649Z Deploy-selector lint: 106 references checked (106 OK, 0 MISSING, 0 UNCHECKED).
+contracts-1  | 2026-12-05T18:41:28.282140641Z 
+contracts-1  | 2026-12-05T18:41:28.282141866Z   ✅ LINT PASSED — all 106 getFunction(...) references resolve against the current ABIs.
+contracts-1  | 2026-12-05T18:41:28.282144256Z 
+contracts-1  | 2026-12-05T18:41:28.299159064Z    ⏱  audit:deploy-selectors took 2s
+contracts-1  | 2026-12-05T18:41:28.299341230Z 🔄 Starting public chain deployments in background (parallel with PNH + PNs)...
+contracts-1  | 2026-12-05T18:41:28.299663236Z Deploying Public Chain contracts for A...
+contracts-1  | 2026-12-05T18:41:28.299892476Z ⏭️  HUB_ENABLED=false — skipping PNH deploy, business roles, and PNH_* env writes
+contracts-1  | 2026-12-05T18:41:28.300333196Z Deploying Privacy Node and Public Chain contracts...
+contracts-1  | 2026-12-05T18:41:28.301686858Z Deploying contracts into Privacy Node A...
+contracts-1  | 2026-12-05T18:42:25.728817249Z ✅ Privacy Node A deployment completed successfully
+contracts-1  | 2026-12-05T18:42:25.768558284Z Updated Relayer's .A.env with contract proxy values.
+contracts-1  | 2026-12-05T18:42:25.781462663Z 🔐 Activating business roles for Privacy Node A (registry=0x959922bE3CAee4b8Cd9a407cc3ac1C251C2007B1)...
+contracts-1  | 2026-12-05T18:42:27.352064905Z 🚀 Activating business roles on Privacy Node A...
+contracts-1  | 2026-12-05T18:42:27.352096411Z ============================================================
+contracts-1  | 2026-12-05T18:42:27.386417453Z 📍 Signer: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+contracts-1  | 2026-12-05T18:42:27.448605275Z 📍 RaylsAccessManagerV1: 0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e
+contracts-1  | 2026-12-05T18:42:27.459918495Z 📍 TokenRegistryV1: 0x70e0bA845a1A0F2DA3359C97E0285013525FFC49
+contracts-1  | 2026-12-05T18:42:27.472570260Z 📍 RNUserGovernanceV1: 0x9A9f2CCfdE556A7E9Ff0848998Aa4a0CFD8863AE
+contracts-1  | 2026-12-05T18:42:27.472593965Z 
+contracts-1  | 2026-12-05T18:42:27.472595593Z 📝 Step 1: Registering business roles...
+contracts-1  | 2026-12-05T18:42:31.666302672Z    ✅ Registered: PRIVACY_NODE_OPERATOR (tx: 0x6e90eed014d59442fed890f14e4a00ded1020ecb42f161ad6fd6f8b3088f20e0)
+contracts-1  | 2026-12-05T18:42:31.666348485Z    ✅ Registered: BANK_EMPLOYEE (tx: 0x6f01845b412e2462908857473a8416bf11be437578acb08c26d108366381f966)
+contracts-1  | 2026-12-05T18:42:31.666370896Z    ✅ Registered: AUDITOR (tx: 0x399e7afc4de4e51ce1ba3b1d5dc3019b13ac23a90e5a8f9fb35384cb4a82b048)
+contracts-1  | 2026-12-05T18:42:31.666384922Z    ✅ Registered: COMPLIANCE_OFFICER (tx: 0xa8f4a00cebc4f6f3d1dd1db5aac9632cacfa4dc044c2f4f6e2cff19e82ca0df7)
+contracts-1  | 2026-12-05T18:42:31.714300177Z 
+contracts-1  | 2026-12-05T18:42:31.714333902Z    Role IDs:
+contracts-1  | 2026-12-05T18:42:31.714335939Z    PRIVACY_NODE_OPERATOR: 13
+contracts-1  | 2026-12-05T18:42:31.714337094Z    BANK_EMPLOYEE: 14
+contracts-1  | 2026-12-05T18:42:31.714338257Z    AUDITOR: 15
+contracts-1  | 2026-12-05T18:42:31.714339324Z    COMPLIANCE_OFFICER: 16
+contracts-1  | 2026-12-05T18:42:31.714340415Z 
+contracts-1  | 2026-12-05T18:42:31.714341457Z 📝 Step 2: Mapping functions to roles...
+contracts-1  | 2026-12-05T18:42:35.905173441Z    ✅ Mapped 4 function→role configurations
+contracts-1  | 2026-12-05T18:42:35.905207996Z 
+contracts-1  | 2026-12-05T18:42:35.905209872Z 📝 Step 3: Setting role hierarchy...
+contracts-1  | 2026-12-05T18:42:40.019653997Z    ✅ Role hierarchy configured
+contracts-1  | 2026-12-05T18:42:40.019693055Z 
+contracts-1  | 2026-12-05T18:42:40.019695052Z 📝 Step 4: Labeling roles...
+contracts-1  | 2026-12-05T18:42:44.128636146Z    ✅ Roles labeled
+contracts-1  | 2026-12-05T18:42:44.128666439Z 
+contracts-1  | 2026-12-05T18:42:44.128668137Z ============================================================
+contracts-1  | 2026-12-05T18:42:44.128669834Z ✅ PN-A business roles activated successfully!
+contracts-1  | 2026-12-05T18:42:44.128702729Z 
+contracts-1  | 2026-12-05T18:42:44.128715782Z Role Hierarchy:
+contracts-1  | 2026-12-05T18:42:44.128717425Z   ADMIN_ROLE (0)
+contracts-1  | 2026-12-05T18:42:44.128719034Z   └── PRIVACY_NODE_OPERATOR (13) ← guardian: ADMIN_ROLE
+contracts-1  | 2026-12-05T18:42:44.128720798Z       ├── BANK_EMPLOYEE (14)
+contracts-1  | 2026-12-05T18:42:44.128722140Z       ├── AUDITOR (15)
+contracts-1  | 2026-12-05T18:42:44.128723770Z       └── COMPLIANCE_OFFICER (16) ← guardian: PRIVACY_NODE_OPERATOR
+contracts-1  | 2026-12-05T18:42:44.128725309Z 
+contracts-1  | 2026-12-05T18:42:44.128736163Z Function Mappings:
+contracts-1  | 2026-12-05T18:42:44.128964767Z   TokenRegistryV1.updatePrivacyNodeStatus()  → PRIVACY_NODE_OPERATOR
+contracts-1  | 2026-12-05T18:42:44.128967410Z   TokenRegistryV1.registerToken()            → BANK_EMPLOYEE
+contracts-1  | 2026-12-05T18:42:44.129079184Z   RNUserGovernanceV1.createUser()            → PRIVACY_NODE_OPERATOR
+contracts-1  | 2026-12-05T18:42:44.129087211Z   RNUserGovernanceV1.approveUser()           → PRIVACY_NODE_OPERATOR
+contracts-1  | 2026-12-05T18:42:44.129088555Z   RNUserGovernanceV1.rejectUser()            → PRIVACY_NODE_OPERATOR
+contracts-1  | 2026-12-05T18:42:44.129089762Z   RNUserGovernanceV1.removeUser()            → PRIVACY_NODE_OPERATOR
+contracts-1  | 2026-12-05T18:42:44.129091049Z   RNUserGovernanceV1.setAddressPairApproval  → PRIVACY_NODE_OPERATOR
+contracts-1  | 2026-12-05T18:42:44.129092479Z   RNUserGovernanceV1.addAddressPair()        → BANK_EMPLOYEE
+contracts-1  | 2026-12-05T18:42:44.129094033Z   RNUserGovernanceV1.removeAddressPair()     → BANK_EMPLOYEE
+contracts-1  | 2026-12-05T18:42:44.129095389Z 
+contracts-1  | 2026-12-05T18:42:44.129107694Z Next steps:
+contracts-1  | 2026-12-05T18:42:44.129118813Z   1. Grant PRIVACY_NODE_OPERATOR to "Marcos": npx hardhat grant-business-role --pn A --role PRIVACY_NODE_OPERATOR --account <address>
+contracts-1  | 2026-12-05T18:42:44.129120986Z   2. The PRIVACY_NODE_OPERATOR can then grant BANK_EMPLOYEE, AUDITOR, COMPLIANCE_OFFICER
+contracts-1  | 2026-12-05T18:42:44.147227361Z ✅ PN A business roles activated
+contracts-1  | 2026-12-05T18:42:44.147244875Z 🔍 On-chain audit: PN A AccessManager state against current ABIs...
+contracts-1  | 2026-12-05T18:42:46.178817262Z [Warning] Invalid Fragment {"type":"function","name":"baseStandard","inputs":[{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"outputs":[{"name":"","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"stateMutability":"pure"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:46.178848081Z [Warning] Invalid Fragment {"type":"function","name":"buildAddTokenPayload","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"},{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"},{"name":"pnRegistryAddress","type":"address","internalType":"address"},{"name":"issuerChainId","type":"uint256","internalType":"uint256"},{"name":"name","type":"string","internalType":"string"},{"name":"symbol","type":"string","internalType":"string"},{"name":"uri","type":"string","internalType":"string"}],"outputs":[{"name":"","type":"bytes","internalType":"bytes"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:46.178852691Z [Warning] Invalid Fragment {"type":"function","name":"getTokenStandard","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"}],"outputs":[{"name":"","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:46.178882940Z [Warning] Invalid Fragment {"type":"function","name":"readTokenMetadata","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"},{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"outputs":[{"name":"tokenName","type":"string","internalType":"string"},{"name":"tokenSymbol","type":"string","internalType":"string"},{"name":"tokenUri","type":"string","internalType":"string"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:46.179149855Z [Warning] Invalid Fragment {"type":"function","name":"readTotalSupply","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"},{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"outputs":[{"name":"","type":"uint256","internalType":"uint256"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:46.425157497Z 
+contracts-1  | 2026-12-05T18:42:46.425186619Z On-chain selector audit:
+contracts-1  | 2026-12-05T18:42:46.425192591Z   AccessManager:        0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e
+contracts-1  | 2026-12-05T18:42:46.425193860Z   Block range scanned:  112 → 148  (source: env, PRIVACY_NODE_A_STARTING_BLOCK)
+contracts-1  | 2026-12-05T18:42:46.425195398Z   Managed contracts:    14
+contracts-1  | 2026-12-05T18:42:46.425196369Z   Live mappings:        15
+contracts-1  | 2026-12-05T18:42:46.425197786Z   OK / STALE:           15 / 0
+contracts-1  | 2026-12-05T18:42:46.425198671Z   Registry hygiene:     0 unregistered addresses, 2 name divergences (informational)
+contracts-1  | 2026-12-05T18:42:46.425199586Z 
+contracts-1  | 2026-12-05T18:42:46.425200379Z   REGISTRY HYGIENE — informational, not drift:
+contracts-1  | 2026-12-05T18:42:46.425201347Z     NAME DIVERGES 0x70e0ba845a1a0f2da3359c97e0285013525ffc49  registry='TokenRegistry'  artifact='PNTokenRegistryV1'
+contracts-1  | 2026-12-05T18:42:46.425202304Z     NAME DIVERGES 0x9a9f2ccfde556a7e9ff0848998aa4a0cfd8863ae  registry='RNUserGovernance'  artifact='RNUserGovernanceV1'
+contracts-1  | 2026-12-05T18:42:46.425203226Z 
+contracts-1  | 2026-12-05T18:42:46.425204017Z   ✅ AUDIT PASSED — no selector drift; on-chain state matches current ABIs.
+contracts-1  | 2026-12-05T18:42:46.425204952Z 
+contracts-1  | 2026-12-05T18:42:46.447957116Z    ⏱  audit:pn:onchain-selectors (PN A) took 2s
+contracts-1  | 2026-12-05T18:42:46.448478472Z All Privacy Node contracts deployed.
+contracts-1  | 2026-12-05T18:42:46.448527350Z ⏭️  HUB_ENABLED=false — skipping PNH standard-template seeding
+contracts-1  | 2026-12-05T18:42:46.448560255Z Waiting for public chain deployments to finish...
+contracts-1  | 2026-12-05T18:42:54.953941428Z ✅ Public Chain A deployment completed successfully
+contracts-1  | 2026-12-05T18:42:54.975396798Z 🔍 On-chain audit: PC (A) AccessManager state against current ABIs...
+contracts-1  | 2026-12-05T18:42:57.383055782Z [Warning] Invalid Fragment {"type":"function","name":"baseStandard","inputs":[{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"outputs":[{"name":"","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"stateMutability":"pure"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:57.383109613Z [Warning] Invalid Fragment {"type":"function","name":"buildAddTokenPayload","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"},{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"},{"name":"pnRegistryAddress","type":"address","internalType":"address"},{"name":"issuerChainId","type":"uint256","internalType":"uint256"},{"name":"name","type":"string","internalType":"string"},{"name":"symbol","type":"string","internalType":"string"},{"name":"uri","type":"string","internalType":"string"}],"outputs":[{"name":"","type":"bytes","internalType":"bytes"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:57.383115687Z [Warning] Invalid Fragment {"type":"function","name":"getTokenStandard","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"}],"outputs":[{"name":"","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:57.383123499Z [Warning] Invalid Fragment {"type":"function","name":"readTokenMetadata","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"},{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"outputs":[{"name":"tokenName","type":"string","internalType":"string"},{"name":"tokenSymbol","type":"string","internalType":"string"},{"name":"tokenUri","type":"string","internalType":"string"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:57.383170488Z [Warning] Invalid Fragment {"type":"function","name":"readTotalSupply","inputs":[{"name":"tokenAddress","type":"address","internalType":"address"},{"name":"ercStandard","type":"SharedObjects.ErcStandard","internalType":"enum SharedObjects.ErcStandard"}],"outputs":[{"name":"","type":"uint256","internalType":"uint256"}],"stateMutability":"view"}: invalid type (argument="type", value="SharedObjects.ErcStandard", code=INVALID_ARGUMENT, version=6.17.0)
+contracts-1  | 2026-12-05T18:42:57.620170277Z 
+contracts-1  | 2026-12-05T18:42:57.620200215Z On-chain selector audit:
+contracts-1  | 2026-12-05T18:42:57.620202549Z   AccessManager:        0x3d180D57b39D873E6B64D3d02D6F013987Fcf9fc
+contracts-1  | 2026-12-05T18:42:57.620204007Z   Block range scanned:  27096928 → 27097028  (source: env, PRIVACY_NODE_A_PUBLIC_CHAIN_STARTING_BLOCK)
+contracts-1  | 2026-12-05T18:42:57.620205912Z   Managed contracts:    7
+contracts-1  | 2026-12-05T18:42:57.620207075Z   Live mappings:        13
+contracts-1  | 2026-12-05T18:42:57.620208188Z   OK / STALE:           13 / 0
+contracts-1  | 2026-12-05T18:42:57.620209234Z   Registry hygiene:     0 unregistered addresses, 2 name divergences (informational)
+contracts-1  | 2026-12-05T18:42:57.620210418Z 
+contracts-1  | 2026-12-05T18:42:57.620211461Z   REGISTRY HYGIENE — informational, not drift:
+contracts-1  | 2026-12-05T18:42:57.620212819Z     NAME DIVERGES 0xc780e2d92a3c3907c275e8ad8f5a841af4ffc1a1  registry='PublicRNEndpoint'  artifact='PublicRNEndpointV1'
+contracts-1  | 2026-12-05T18:42:57.620214136Z     NAME DIVERGES 0x6e74fdcdebc1109dc19f67edde34e928e427e008  registry='RNContractFactory'  artifact='RNContractFactoryV1'
+contracts-1  | 2026-12-05T18:42:57.620230380Z 
+contracts-1  | 2026-12-05T18:42:57.620232011Z   ✅ AUDIT PASSED — no selector drift; on-chain state matches current ABIs.
+contracts-1  | 2026-12-05T18:42:57.620233175Z 
+contracts-1  | 2026-12-05T18:42:57.642575704Z    ⏱  audit:pc:onchain-selectors (PC A) took 3s
+contracts-1  | 2026-12-05T18:42:57.642830796Z All Public Chain contracts deployed.
+contracts-1  | 2026-12-05T18:42:57.642891241Z Running npm bindings:delete relayer...
+contracts-1  | 2026-12-05T18:42:57.710510794Z 
+contracts-1  | 2026-12-05T18:42:57.710533675Z > @rayls/contracts@2.6.3-nightly.2 bindings:delete
+contracts-1  | 2026-12-05T18:42:57.710536213Z > bash scripts/delete-bindings.sh /parfin/rayls-privacy-relayer-api/contracts
+contracts-1  | 2026-12-05T18:42:57.710537390Z 
+contracts-1  | 2026-12-05T18:42:57.714070271Z Deleting subdirectories and their contents from /parfin/rayls-privacy-relayer-api/contracts
+contracts-1  | 2026-12-05T18:42:57.714089706Z All subdirectories have been deleted while preserving root files.
+contracts-1  | 2026-12-05T18:42:57.718289329Z Running npm bindings:generate:relayer ...
+contracts-1  | 2026-12-05T18:42:57.785205347Z 
+contracts-1  | 2026-12-05T18:42:57.785228022Z > @rayls/contracts@2.6.3-nightly.2 bindings:generate:relayer
+contracts-1  | 2026-12-05T18:42:57.785230371Z > node scripts/generate-bindings.js relayer
+contracts-1  | 2026-12-05T18:42:57.785231865Z 
+contracts-1  | 2026-12-05T18:42:57.806480071Z 📋 Generating bindings to relayer (36 contracts) — abigen v2
+contracts-1  | 2026-12-05T18:42:57.806760715Z 🧹 Cleaning bindings directory...
+contracts-1  | 2026-12-05T18:42:57.806777420Z 🧹 ✅ Cleaning bindings directory... done
+contracts-1  | 2026-12-05T18:42:57.806891500Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-Payments/EnygmaV1.sol
+contracts-1  | 2026-12-05T18:42:57.807669891Z ⚒️  Executing: abigen --v2 --abi bindings/EnygmaV1.abi --bin bindings/EnygmaV1.bin --pkg EnygmaV1 --type EnygmaV1 --out bindings/EnygmaV1.go
+contracts-1  | 2026-12-05T18:42:57.809596666Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-DVP/DvpTeleport.sol
+contracts-1  | 2026-12-05T18:42:57.809837642Z ⚒️  Executing: abigen --v2 --abi bindings/DvpTeleport.abi --bin bindings/DvpTeleport.bin --pkg DvpTeleport --type DvpTeleport --out bindings/DvpTeleport.go
+contracts-1  | 2026-12-05T18:42:57.810745857Z 🔍 Processing: src/rayls-protocol/interfaces/IEnygmaDvpIntegration.sol
+contracts-1  | 2026-12-05T18:42:57.811038874Z ⚒️  Executing: abigen --v2 --abi bindings/IEnygmaDvpIntegration.abi --bin bindings/IEnygmaDvpIntegration.bin --pkg IEnygmaDvpIntegration --type IEnygmaDvpIntegration --out bindings/IEnygmaDvpIntegration.go
+contracts-1  | 2026-12-05T18:42:57.813201810Z 🔍 Processing: src/privateHub/Teleport/TeleportV1.sol
+contracts-1  | 2026-12-05T18:42:57.813815544Z ⚒️  Executing: abigen --v2 --abi bindings/TeleportV1.abi --bin bindings/TeleportV1.bin --pkg TeleportV1 --type TeleportV1 --out bindings/TeleportV1.go
+contracts-1  | 2026-12-05T18:42:57.814899716Z 🔍 Processing: src/privateHub/ParticipantStorage/ParticipantStorageV1.sol
+contracts-1  | 2026-12-05T18:42:57.815560914Z ⚒️  Executing: abigen --v2 --abi bindings/ParticipantStorageV1.abi --bin bindings/ParticipantStorageV1.bin --pkg ParticipantStorageV1 --type ParticipantStorageV1 --out bindings/ParticipantStorageV1.go
+contracts-1  | 2026-12-05T18:42:57.818668873Z 🔍 Processing: src/privateHub/ParticipantStorage/modules/AuditManager/AuditManagerV1.sol
+contracts-1  | 2026-12-05T18:42:57.822463106Z ⚒️  Executing: abigen --v2 --abi bindings/AuditManagerV1.abi --bin bindings/AuditManagerV1.bin --pkg AuditManagerV1 --type AuditManagerV1 --out bindings/AuditManagerV1.go
+contracts-1  | 2026-12-05T18:42:57.826544692Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-DVP/DvpErc1155PNH.sol
+contracts-1  | 2026-12-05T18:42:57.827522552Z ⚒️  Executing: abigen --v2 --abi bindings/DvpErc1155PNH.abi --bin bindings/DvpErc1155PNH.bin --pkg DvpErc1155PNH --type DvpErc1155PNH --out bindings/DvpErc1155PNH.go
+contracts-1  | 2026-12-05T18:42:57.831580094Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-DVP/DvpErc721PNH.sol
+contracts-1  | 2026-12-05T18:42:57.832016554Z ⚒️  Executing: abigen --v2 --abi bindings/DvpErc721PNH.abi --bin bindings/DvpErc721PNH.bin --pkg DvpErc721PNH --type DvpErc721PNH --out bindings/DvpErc721PNH.go
+contracts-1  | 2026-12-05T18:42:57.836521416Z 🔍 Processing: src/rayls-protocol/PNCommunicator/PNCommunicatorV1.sol
+contracts-1  | 2026-12-05T18:42:57.837573004Z ⚒️  Executing: abigen --v2 --abi bindings/PNCommunicatorV1.abi --bin bindings/PNCommunicatorV1.bin --pkg PNCommunicatorV1 --type PNCommunicatorV1 --out bindings/PNCommunicatorV1.go
+contracts-1  | 2026-12-05T18:42:57.841262149Z 🔍 Processing: src/rayls-protocol/ParticipantStorageReplica/ParticipantStorageReplicaV1.sol
+contracts-1  | 2026-12-05T18:42:57.841627369Z ⚒️  Executing: abigen --v2 --abi bindings/ParticipantStorageReplicaV1.abi --bin bindings/ParticipantStorageReplicaV1.bin --pkg ParticipantStorageReplicaV1 --type ParticipantStorageReplicaV1 --out bindings/ParticipantStorageReplicaV1.go
+contracts-1  | 2026-12-05T18:42:57.845564111Z 🔍 Processing: src/privateHub/TemplateRegistry/TemplateRegistryV1.sol
+contracts-1  | 2026-12-05T18:42:57.846031009Z ⚒️  Executing: abigen --v2 --abi bindings/TemplateRegistryV1.abi --bin bindings/TemplateRegistryV1.bin --pkg TemplateRegistryV1 --type TemplateRegistryV1 --out bindings/TemplateRegistryV1.go
+contracts-1  | 2026-12-05T18:42:57.846814230Z 🔍 Processing: src/rayls-protocol/TemplateRegistryReplica/TemplateRegistryReplicaV1.sol
+contracts-1  | 2026-12-05T18:42:57.853211323Z ⚒️  Executing: abigen --v2 --abi bindings/TemplateRegistryReplicaV1.abi --bin bindings/TemplateRegistryReplicaV1.bin --pkg TemplateRegistryReplicaV1 --type TemplateRegistryReplicaV1 --out bindings/TemplateRegistryReplicaV1.go
+contracts-1  | 2026-12-05T18:42:57.861036107Z 🔍 Processing: src/rayls-protocol/ProgrammabilityExecutor/ProgrammabilityExecutorV1.sol
+contracts-1  | 2026-12-05T18:42:57.861179448Z ⚒️  Executing: abigen --v2 --abi bindings/ProgrammabilityExecutorV1.abi --bin bindings/ProgrammabilityExecutorV1.bin --pkg ProgrammabilityExecutorV1 --type ProgrammabilityExecutorV1 --out bindings/ProgrammabilityExecutorV1.go
+contracts-1  | 2026-12-05T18:42:57.862454877Z 🔍 Processing: src/privateHub/Proofs/Proofs.sol
+contracts-1  | 2026-12-05T18:42:57.862715103Z ⚒️  Executing: abigen --v2 --abi bindings/Proofs.abi --bin bindings/Proofs.bin --pkg Proofs --type Proofs --out bindings/Proofs.go
+contracts-1  | 2026-12-05T18:42:57.872339793Z 🔍 Processing: src/privateHub/ResourceRegistry/ResourceRegistryV1.sol
+contracts-1  | 2026-12-05T18:42:57.872683698Z ⚒️  Executing: abigen --v2 --abi bindings/ResourceRegistryV1.abi --bin bindings/ResourceRegistryV1.bin --pkg ResourceRegistryV1 --type ResourceRegistryV1 --out bindings/ResourceRegistryV1.go
+contracts-1  | 2026-12-05T18:42:57.874415391Z 🔍 Processing: src/rayls-protocol/TokenRegistry/PNTokenRegistryV1.sol
+contracts-1  | 2026-12-05T18:42:57.874805049Z ⚒️  Executing: abigen --v2 --abi bindings/PNTokenRegistryV1.abi --bin bindings/PNTokenRegistryV1.bin --pkg PNTokenRegistryV1 --type PNTokenRegistryV1 --out bindings/PNTokenRegistryV1.go
+contracts-1  | 2026-12-05T18:42:57.880211007Z 🔍 Processing: src/rayls-protocol/TokenRegistry/modules/TokenCore/PNTokenCoreV1.sol
+contracts-1  | 2026-12-05T18:42:57.892437865Z ⚒️  Executing: abigen --v2 --combined-json bindings/PNTokenCoreV1.combined.json --pkg PNTokenCoreV1 --out bindings/PNTokenCoreV1.go (with 1 library deps)
+contracts-1  | 2026-12-05T18:42:57.898655753Z 🔍 Processing: src/rayls-protocol/TokenRegistry/modules/TokenFreezeManager/PNTokenFreezeManagerV1.sol
+contracts-1  | 2026-12-05T18:42:57.900110141Z ⚒️  Executing: abigen --v2 --abi bindings/PNTokenFreezeManagerV1.abi --bin bindings/PNTokenFreezeManagerV1.bin --pkg PNTokenFreezeManagerV1 --type PNTokenFreezeManagerV1 --out bindings/PNTokenFreezeManagerV1.go
+contracts-1  | 2026-12-05T18:42:57.922085341Z 🔍 Processing: src/rayls-protocol/Endpoint/EndpointV1.sol
+contracts-1  | 2026-12-05T18:42:57.922253027Z ⚒️  Executing: abigen --v2 --abi bindings/EndpointV1.abi --bin bindings/EndpointV1.bin --pkg EndpointV1 --type EndpointV1 --out bindings/EndpointV1.go
+contracts-1  | 2026-12-05T18:42:57.936830719Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-Payments/EnygmaPNEvents.sol
+contracts-1  | 2026-12-05T18:42:57.937057904Z ⚒️  Executing: abigen --v2 --abi bindings/EnygmaPNEvents.abi --bin bindings/EnygmaPNEvents.bin --pkg EnygmaPNEvents --type EnygmaPNEvents --out bindings/EnygmaPNEvents.go
+contracts-1  | 2026-12-05T18:42:57.957299516Z 🔍 Processing: src/rayls-protocol/DeploymentProxyRegistry/DeploymentProxyRegistryV1.sol
+contracts-1  | 2026-12-05T18:42:57.958436665Z ⚒️  Executing: abigen --v2 --abi bindings/DeploymentProxyRegistryV1.abi --bin bindings/DeploymentProxyRegistryV1.bin --pkg DeploymentProxyRegistryV1 --type DeploymentProxyRegistryV1 --out bindings/DeploymentProxyRegistryV1.go
+contracts-1  | 2026-12-05T18:42:57.972664366Z 🔍 Processing: src/rayls-protocol-sdk/contracts/EnygmaPNHEvents.sol
+contracts-1  | 2026-12-05T18:42:57.976030591Z ⚒️  Executing: abigen --v2 --abi bindings/EnygmaPNHEvents.abi --bin bindings/EnygmaPNHEvents.bin --pkg EnygmaPNHEvents --type EnygmaPNHEvents --out bindings/EnygmaPNHEvents.go
+contracts-1  | 2026-12-05T18:42:58.005048935Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-Payments/EnygmaDvpIntegration.sol
+contracts-1  | 2026-12-05T18:42:58.005312345Z ⚒️  Executing: abigen --v2 --abi bindings/EnygmaDvpIntegration.abi --bin bindings/EnygmaDvpIntegration.bin --pkg EnygmaDvpIntegration --type EnygmaDvpIntegration --out bindings/EnygmaDvpIntegration.go
+contracts-1  | 2026-12-05T18:42:58.029882180Z 🔍 Processing: src/rayls-protocol-sdk/tokens/RaylsEnygmaHandler.sol
+contracts-1  | 2026-12-05T18:42:58.030529237Z ⚒️  Executing: abigen --v2 --abi bindings/RaylsEnygmaHandler.abi --bin bindings/RaylsEnygmaHandler.bin --pkg RaylsEnygmaHandler --type RaylsEnygmaHandler --out bindings/RaylsEnygmaHandler.go
+contracts-1  | 2026-12-05T18:42:58.039283749Z 🔍 Processing: src/rayls-protocol-sdk/tokens/RaylsErc1155DvpHandler.sol
+contracts-1  | 2026-12-05T18:42:58.039762712Z ⚒️  Executing: abigen --v2 --abi bindings/RaylsErc1155DvpHandler.abi --bin bindings/RaylsErc1155DvpHandler.bin --pkg RaylsErc1155DvpHandler --type RaylsErc1155DvpHandler --out bindings/RaylsErc1155DvpHandler.go
+contracts-1  | 2026-12-05T18:42:58.042664700Z 🔍 Processing: src/rayls-protocol-sdk/tokens/RaylsErc721DvpHandler.sol
+contracts-1  | 2026-12-05T18:42:58.047064834Z ⚒️  Executing: abigen --v2 --abi bindings/RaylsErc721DvpHandler.abi --bin bindings/RaylsErc721DvpHandler.bin --pkg RaylsErc721DvpHandler --type RaylsErc721DvpHandler --out bindings/RaylsErc721DvpHandler.go
+contracts-1  | 2026-12-05T18:42:58.077707218Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol
+contracts-1  | 2026-12-05T18:42:58.078761703Z ⚒️  Executing: abigen --v2 --abi bindings/Dvp.abi --bin bindings/Dvp.bin --pkg Dvp --type Dvp --out bindings/Dvp.go
+contracts-1  | 2026-12-05T18:42:58.096392836Z 🔍 Processing: src/rayls-protocol/Enygma/Enygma-Payments/EnygmaTeleport.sol
+contracts-1  | 2026-12-05T18:42:58.096410238Z ⚒️  Executing: abigen --v2 --abi bindings/EnygmaTeleport.abi --bin bindings/EnygmaTeleport.bin --pkg EnygmaTeleport --type EnygmaTeleport --out bindings/EnygmaTeleport.go
+contracts-1  | 2026-12-05T18:42:58.129108821Z 🔍 Processing: src/privateHub/AccessControl/RaylsAccessManagerV1.sol
+contracts-1  | 2026-12-05T18:42:58.130610168Z ⚒️  Executing: abigen --v2 --combined-json bindings/RaylsAccessManagerV1.combined.json --pkg RaylsAccessManagerV1 --out bindings/RaylsAccessManagerV1.go (with 5 library deps)
+contracts-1  | 2026-12-05T18:42:58.184423726Z 🔍 Processing: src/rayls-node/rayls-privacy-node/RNEndpointV1.sol
+contracts-1  | 2026-12-05T18:42:58.185015327Z ⚒️  Executing: abigen --v2 --abi bindings/RNEndpointV1.abi --bin bindings/RNEndpointV1.bin --pkg RNEndpointV1 --type RNEndpointV1 --out bindings/RNEndpointV1.go
+contracts-1  | 2026-12-05T18:42:58.189192010Z 🔍 Processing: src/rayls-node/rayls-privacy-node/PublicRNEndpointV1.sol
+contracts-1  | 2026-12-05T18:42:58.194371244Z ⚒️  Executing: abigen --v2 --abi bindings/PublicRNEndpointV1.abi --bin bindings/PublicRNEndpointV1.bin --pkg PublicRNEndpointV1 --type PublicRNEndpointV1 --out bindings/PublicRNEndpointV1.go
+contracts-1  | 2026-12-05T18:42:58.240699522Z 🔍 Processing: src/rayls-node/rayls-privacy-node/RNMessageDispatcherV1.sol
+contracts-1  | 2026-12-05T18:42:58.240958301Z ⚒️  Executing: abigen --v2 --abi bindings/RNMessageDispatcherV1.abi --bin bindings/RNMessageDispatcherV1.bin --pkg RNMessageDispatcherV1 --type RNMessageDispatcherV1 --out bindings/RNMessageDispatcherV1.go
+contracts-1  | 2026-12-05T18:42:58.248576426Z 🔍 Processing: src/rayls-node/rayls-privacy-node/RNUserGovernanceV1.sol
+contracts-1  | 2026-12-05T18:42:58.255324774Z ⚒️  Executing: abigen --v2 --abi bindings/RNUserGovernanceV1.abi --bin bindings/RNUserGovernanceV1.bin --pkg RNUserGovernanceV1 --type RNUserGovernanceV1 --out bindings/RNUserGovernanceV1.go
+contracts-1  | 2026-12-05T18:42:58.262256972Z 🔍 Processing: src/rayls-node/rayls-public-chain/tokens/PublicChainERC1155.sol
+contracts-1  | 2026-12-05T18:42:58.262818057Z ⚒️  Executing: abigen --v2 --abi bindings/PublicChainERC1155.abi --bin bindings/PublicChainERC1155.bin --pkg PublicChainERC1155 --type PublicChainERC1155 --out bindings/PublicChainERC1155.go
+contracts-1  | 2026-12-05T18:42:58.287708897Z 🔍 Processing: src/rayls-node/rayls-public-chain/tokens/PublicChainERC20.sol
+contracts-1  | 2026-12-05T18:42:58.288291331Z ⚒️  Executing: abigen --v2 --abi bindings/PublicChainERC20.abi --bin bindings/PublicChainERC20.bin --pkg PublicChainERC20 --type PublicChainERC20 --out bindings/PublicChainERC20.go
+contracts-1  | 2026-12-05T18:42:58.310320861Z 🔍 Processing: src/rayls-node/rayls-public-chain/tokens/PublicChainERC721.sol
+contracts-1  | 2026-12-05T18:42:58.313752662Z ⚒️  Executing: abigen --v2 --abi bindings/PublicChainERC721.abi --bin bindings/PublicChainERC721.bin --pkg PublicChainERC721 --type PublicChainERC721 --out bindings/PublicChainERC721.go
+contracts-1  | 2026-12-05T18:43:02.260178171Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-DVP/DvpTeleport.sol processed successfully
+contracts-1  | 2026-12-05T18:43:03.244090252Z ⚒️  ✅ src/rayls-protocol/TemplateRegistryReplica/TemplateRegistryReplicaV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:03.897224443Z ⚒️  ✅ src/rayls-protocol-sdk/contracts/EnygmaPNHEvents.sol processed successfully
+contracts-1  | 2026-12-05T18:43:04.601077534Z ⚒️  ✅ src/rayls-protocol/ParticipantStorageReplica/ParticipantStorageReplicaV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:04.723075463Z ⚒️  ✅ src/privateHub/ResourceRegistry/ResourceRegistryV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:04.985191460Z ⚒️  ✅ src/privateHub/Proofs/Proofs.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.053615430Z ⚒️  ✅ src/rayls-protocol/interfaces/IEnygmaDvpIntegration.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.242618713Z ⚒️  ✅ src/rayls-protocol/ProgrammabilityExecutor/ProgrammabilityExecutorV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.330542944Z ⚒️  ✅ src/privateHub/ParticipantStorage/modules/AuditManager/AuditManagerV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.342073416Z ⚒️  ✅ src/privateHub/Teleport/TeleportV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.548611678Z ⚒️  ✅ src/rayls-protocol/TokenRegistry/PNTokenRegistryV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.566452760Z ⚒️  ✅ src/rayls-protocol/PNCommunicator/PNCommunicatorV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.591460187Z ⚒️  ✅ src/privateHub/ParticipantStorage/ParticipantStorageV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.591599270Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-DVP/DvpErc721PNH.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.700100537Z ⚒️  ✅ src/privateHub/TemplateRegistry/TemplateRegistryV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.863266263Z ⚒️  ✅ src/rayls-protocol/TokenRegistry/modules/TokenFreezeManager/PNTokenFreezeManagerV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:05.957082772Z ⚒️  ✅ src/rayls-protocol/DeploymentProxyRegistry/DeploymentProxyRegistryV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.117079864Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-Payments/EnygmaV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.192084557Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-Payments/EnygmaDvpIntegration.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.212746163Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-Payments/EnygmaTeleport.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.261092002Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-DVP/DvpErc1155PNH.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.356424881Z ⚒️  ✅ src/rayls-node/rayls-public-chain/tokens/PublicChainERC20.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.450424319Z ⚒️  ✅ src/rayls-node/rayls-public-chain/tokens/PublicChainERC721.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.478857324Z ⚒️  ✅ src/rayls-protocol-sdk/tokens/RaylsErc1155DvpHandler.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.479252250Z ⚒️  ✅ src/rayls-node/rayls-privacy-node/RNEndpointV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.531123642Z ⚒️  ✅ src/rayls-protocol/Endpoint/EndpointV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.618113785Z ⚒️  ✅ src/rayls-protocol-sdk/tokens/RaylsErc721DvpHandler.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.631089765Z ⚒️  ✅ src/rayls-node/rayls-privacy-node/PublicRNEndpointV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.644428995Z ⚒️  ✅ src/rayls-node/rayls-privacy-node/RNMessageDispatcherV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.658386038Z ⚒️  ✅ src/rayls-node/rayls-public-chain/tokens/PublicChainERC1155.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.658604868Z ⚒️  ✅ src/rayls-protocol/TokenRegistry/modules/TokenCore/PNTokenCoreV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.684095731Z ⚒️  ✅ src/rayls-protocol-sdk/tokens/RaylsEnygmaHandler.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.695464297Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-Payments/EnygmaPNEvents.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.699287350Z ⚒️  ✅ src/rayls-node/rayls-privacy-node/RNUserGovernanceV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.708505237Z ⚒️  ✅ src/privateHub/AccessControl/RaylsAccessManagerV1.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.713601090Z ⚒️  ✅ src/rayls-protocol/Enygma/Enygma-DVP/Dvp.sol processed successfully
+contracts-1  | 2026-12-05T18:43:06.713743140Z 📁 Organizing .go files in subdirectories...
+contracts-1  | 2026-12-05T18:43:06.714552566Z 📁 Organization completed!
+contracts-1  | 2026-12-05T18:43:06.714561870Z 🎉 Generation of bindings completed!
+contracts-1  | 2026-12-05T18:43:06.720892335Z Running npm bindings:move...
+contracts-1  | 2026-12-05T18:43:06.787640523Z 
+contracts-1  | 2026-12-05T18:43:06.787660012Z > @rayls/contracts@2.6.3-nightly.2 bindings:move
+contracts-1  | 2026-12-05T18:43:06.787661668Z > bash scripts/move-bindings.sh /parfin/rayls-privacy-relayer-api/contracts
+contracts-1  | 2026-12-05T18:43:06.787662697Z 
+contracts-1  | 2026-12-05T18:43:06.791218625Z Copying AuditManagerV1/ to /parfin/rayls-privacy-relayer-api/contracts/AuditManagerV1/
+contracts-1  | 2026-12-05T18:43:06.792884016Z Copying DeploymentProxyRegistryV1/ to /parfin/rayls-privacy-relayer-api/contracts/DeploymentProxyRegistryV1/
+contracts-1  | 2026-12-05T18:43:06.794405235Z Copying Dvp/ to /parfin/rayls-privacy-relayer-api/contracts/Dvp/
+contracts-1  | 2026-12-05T18:43:06.795855945Z Copying DvpErc1155PNH/ to /parfin/rayls-privacy-relayer-api/contracts/DvpErc1155PNH/
+contracts-1  | 2026-12-05T18:43:06.797236159Z Copying DvpErc721PNH/ to /parfin/rayls-privacy-relayer-api/contracts/DvpErc721PNH/
+contracts-1  | 2026-12-05T18:43:06.798618280Z Copying DvpTeleport/ to /parfin/rayls-privacy-relayer-api/contracts/DvpTeleport/
+contracts-1  | 2026-12-05T18:43:06.799931160Z Copying EndpointV1/ to /parfin/rayls-privacy-relayer-api/contracts/EndpointV1/
+contracts-1  | 2026-12-05T18:43:06.801305173Z Copying EnygmaDvpIntegration/ to /parfin/rayls-privacy-relayer-api/contracts/EnygmaDvpIntegration/
+contracts-1  | 2026-12-05T18:43:06.802692387Z Copying EnygmaPNEvents/ to /parfin/rayls-privacy-relayer-api/contracts/EnygmaPNEvents/
+contracts-1  | 2026-12-05T18:43:06.804126569Z Copying EnygmaPNHEvents/ to /parfin/rayls-privacy-relayer-api/contracts/EnygmaPNHEvents/
+contracts-1  | 2026-12-05T18:43:06.805440985Z Copying EnygmaTeleport/ to /parfin/rayls-privacy-relayer-api/contracts/EnygmaTeleport/
+contracts-1  | 2026-12-05T18:43:06.806800157Z Copying EnygmaV1/ to /parfin/rayls-privacy-relayer-api/contracts/EnygmaV1/
+contracts-1  | 2026-12-05T18:43:06.808223008Z Copying IEnygmaDvpIntegration/ to /parfin/rayls-privacy-relayer-api/contracts/IEnygmaDvpIntegration/
+contracts-1  | 2026-12-05T18:43:06.809592009Z Copying PNCommunicatorV1/ to /parfin/rayls-privacy-relayer-api/contracts/PNCommunicatorV1/
+contracts-1  | 2026-12-05T18:43:06.810960353Z Copying PNTokenCoreV1/ to /parfin/rayls-privacy-relayer-api/contracts/PNTokenCoreV1/
+contracts-1  | 2026-12-05T18:43:06.812402485Z Copying PNTokenFreezeManagerV1/ to /parfin/rayls-privacy-relayer-api/contracts/PNTokenFreezeManagerV1/
+contracts-1  | 2026-12-05T18:43:06.813836592Z Copying PNTokenRegistryV1/ to /parfin/rayls-privacy-relayer-api/contracts/PNTokenRegistryV1/
+contracts-1  | 2026-12-05T18:43:06.815228014Z Copying ParticipantStorageReplicaV1/ to /parfin/rayls-privacy-relayer-api/contracts/ParticipantStorageReplicaV1/
+contracts-1  | 2026-12-05T18:43:06.816683157Z Copying ParticipantStorageV1/ to /parfin/rayls-privacy-relayer-api/contracts/ParticipantStorageV1/
+contracts-1  | 2026-12-05T18:43:06.818085783Z Copying ProgrammabilityExecutorV1/ to /parfin/rayls-privacy-relayer-api/contracts/ProgrammabilityExecutorV1/
+contracts-1  | 2026-12-05T18:43:06.819462287Z Copying Proofs/ to /parfin/rayls-privacy-relayer-api/contracts/Proofs/
+contracts-1  | 2026-12-05T18:43:06.821035132Z Copying PublicChainERC1155/ to /parfin/rayls-privacy-relayer-api/contracts/PublicChainERC1155/
+contracts-1  | 2026-12-05T18:43:06.822396096Z Copying PublicChainERC20/ to /parfin/rayls-privacy-relayer-api/contracts/PublicChainERC20/
+contracts-1  | 2026-12-05T18:43:06.823792506Z Copying PublicChainERC721/ to /parfin/rayls-privacy-relayer-api/contracts/PublicChainERC721/
+contracts-1  | 2026-12-05T18:43:06.825174163Z Copying PublicRNEndpointV1/ to /parfin/rayls-privacy-relayer-api/contracts/PublicRNEndpointV1/
+contracts-1  | 2026-12-05T18:43:06.826581940Z Copying RNEndpointV1/ to /parfin/rayls-privacy-relayer-api/contracts/RNEndpointV1/
+contracts-1  | 2026-12-05T18:43:06.827953646Z Copying RNMessageDispatcherV1/ to /parfin/rayls-privacy-relayer-api/contracts/RNMessageDispatcherV1/
+contracts-1  | 2026-12-05T18:43:06.829382915Z Copying RNUserGovernanceV1/ to /parfin/rayls-privacy-relayer-api/contracts/RNUserGovernanceV1/
+contracts-1  | 2026-12-05T18:43:06.830783510Z Copying RaylsAccessManagerV1/ to /parfin/rayls-privacy-relayer-api/contracts/RaylsAccessManagerV1/
+contracts-1  | 2026-12-05T18:43:06.832208376Z Copying RaylsEnygmaHandler/ to /parfin/rayls-privacy-relayer-api/contracts/RaylsEnygmaHandler/
+contracts-1  | 2026-12-05T18:43:06.833613808Z Copying RaylsErc1155DvpHandler/ to /parfin/rayls-privacy-relayer-api/contracts/RaylsErc1155DvpHandler/
+contracts-1  | 2026-12-05T18:43:06.834978925Z Copying RaylsErc721DvpHandler/ to /parfin/rayls-privacy-relayer-api/contracts/RaylsErc721DvpHandler/
+contracts-1  | 2026-12-05T18:43:06.836401504Z Copying ResourceRegistryV1/ to /parfin/rayls-privacy-relayer-api/contracts/ResourceRegistryV1/
+contracts-1  | 2026-12-05T18:43:06.837780767Z Copying TeleportV1/ to /parfin/rayls-privacy-relayer-api/contracts/TeleportV1/
+contracts-1  | 2026-12-05T18:43:06.839168762Z Copying TemplateRegistryReplicaV1/ to /parfin/rayls-privacy-relayer-api/contracts/TemplateRegistryReplicaV1/
+contracts-1  | 2026-12-05T18:43:06.840522642Z Copying TemplateRegistryV1/ to /parfin/rayls-privacy-relayer-api/contracts/TemplateRegistryV1/
+contracts-1  | 2026-12-05T18:43:06.841931756Z All bindings have been copied to /parfin/rayls-privacy-relayer-api/contracts.
+contracts-1  | 2026-12-05T18:43:06.847344465Z Starting authorization monitoring for relayer A...
+contracts-1  | 2026-12-05T18:43:06.847668153Z Governance API bindings generation skipped as GOVERNANCE_ENABLED is set to false.
+contracts-1  | 2026-12-05T18:43:06.847843399Z ops-api bindings generation skipped as OPS_API_ENABLED is set to false.
+contracts-1  | 2026-12-05T18:43:06.847962865Z ✅ Contracts are deployed and you can now start the Key Operation Services, Relayers and Governance.
+contracts-1  | 2026-12-05T18:43:06.848027071Z 📋 You can check authorization progress in /tmp/auth_results
+contracts-1  | 2026-12-05T18:43:06.848034651Z 📊 Current status available at /tmp/deploy_status
+contracts-1  | 2026-12-05T18:43:06.848036207Z Reorganizing .env file to group variables by privacy node...
+contracts-1  | 2026-12-05T18:43:06.849077427Z Starting authorization monitoring for CTS A on http://cts-a:8090/health...
+contracts-1  | 2026-12-05T18:43:06.849090108Z Starting health check for CTS A on http://cts-a:8090/health...
+contracts-1  | 2026-12-05T18:43:06.849095531Z Attempt 1/60: Checking CTS A health...
+contracts-1  | 2026-12-05T18:43:06.849097083Z Testing URL: http://cts-a:8090/health
+contracts-1  | 2026-12-05T18:43:06.851908090Z ✅ .env file reorganized with grouped privacy node variables
+contracts-1  | 2026-12-05T18:43:06.856673734Z Curl exit code: 6
+contracts-1  | 2026-12-05T18:43:06.856685248Z ❌ Curl DNS resolution failed (code 6). The host may not be resolvable yet. Output: 
+contracts-1  | 2026-12-05T18:43:06.856687429Z CTS A not ready yet. Waiting 5s before next attempt...
+contracts-1  | 2026-12-05T18:43:11.858081611Z Attempt 2/60: Checking CTS A health...
+contracts-1  | 2026-12-05T18:43:11.858119736Z Testing URL: http://cts-a:8090/health
+contracts-1  | 2026-12-05T18:43:11.866125695Z Curl exit code: 6
+contracts-1  | 2026-12-05T18:43:11.866158296Z ❌ Curl DNS resolution failed (code 6). The host may not be resolvable yet. Output: 
+contracts-1  | 2026-12-05T18:43:11.866161500Z CTS A not ready yet. Waiting 7s before next attempt...
+contracts-1  | 2026-12-05T18:43:18.867387242Z Attempt 3/60: Checking CTS A health...
+contracts-1  | 2026-12-05T18:43:18.867412064Z Testing URL: http://cts-a:8090/health
+contracts-1  | 2026-12-05T18:43:18.874334160Z Curl exit code: 0
+contracts-1  | 2026-12-05T18:43:18.874352940Z ✅ CTS A is healthy! Response received
+contracts-1  | 2026-12-05T18:43:18.875581874Z Running authorization for relayer A...
+contracts-1  | 2026-12-05T18:43:39.690610630Z ✅ Successfully authorized relayers for A
+contracts-1  | 2026-12-05T18:43:39.690645918Z 🚀 Granting RELAYER to relayer addresses via RaylsAccessManagerV1...
+contracts-1  | 2026-12-05T18:43:39.690647790Z ============================================================
+contracts-1  | 2026-12-05T18:43:39.690648819Z 🔍 Authorizing public relayer: true
+contracts-1  | 2026-12-05T18:43:39.690649794Z 🔍 Fetching RaylsAccessManagerV1 addresses from deployment registries...
+contracts-1  | 2026-12-05T18:43:39.690650773Z 🔍 Fetching Private Relayer addresses from CTS for PN: A
+contracts-1  | 2026-12-05T18:43:39.690651702Z 📡 Fetching relayer addresses from: http://cts-a:8090/public/addresses?service=private_relayer
+contracts-1  | 2026-12-05T18:43:39.690652651Z 🔍 Fetching public relayer addresses from CTS for PN: A
+contracts-1  | 2026-12-05T18:43:39.690653593Z 📡 Fetching relayer addresses from: http://cts-a:8090/public/addresses?service=public_relayer
+contracts-1  | 2026-12-05T18:43:39.690654528Z 💸 Funding public relayer addresses...
+contracts-1  | 2026-12-05T18:43:39.690655405Z 👛 Funding from deployer 0xec37113Ab9d56267CD2Eca1A0b3929CBb012fB83 on public chain (Signer ETH: 45.578215871999550637)
+contracts-1  | 2026-12-05T18:43:39.690656390Z 🔢 Amount per address: 0.5 ETH
+contracts-1  | 2026-12-05T18:43:39.690657250Z 💸 Sending 0.5 ETH to 5 addresses (parallel)...
+contracts-1  | 2026-12-05T18:43:39.690658108Z 💰 Deployer funding completed: 5 successful, 0 failed
+contracts-1  | 2026-12-05T18:43:39.690658946Z 📝 Public Relayer Private Chain Addresses to add: 5
+contracts-1  | 2026-12-05T18:43:39.690659790Z    ✓ 0x81f76fAd1A57eC5de5e2cE3AfB96f7EcF2785d5A
+contracts-1  | 2026-12-05T18:43:39.690660693Z    ✓ 0x0F620F540e2301bfC328eF9329425632c0fA8BDb
+contracts-1  | 2026-12-05T18:43:39.690661582Z    ✓ 0x43854943E1A38A9E3e3399699E478dC07666e0e9
+contracts-1  | 2026-12-05T18:43:39.690662439Z    ✓ 0x069024acB0c339e6EcfdE9Cc8571cb8Afdd5d8C0
+contracts-1  | 2026-12-05T18:43:39.690663283Z    ✓ 0x53eD6a0bc4bf829809Ad8333235FFE13bdc67E16
+contracts-1  | 2026-12-05T18:43:39.690664133Z 👤 Public Relayer Private Signer Address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+contracts-1  | 2026-12-05T18:43:39.690665181Z ============================================================
+contracts-1  | 2026-12-05T18:43:39.690666106Z 📊 Granting RELAYER to Public Relayer Private Chain Addresses: [0x81f76fAd1A57eC5de5e2cE3AfB96f7EcF2785d5A,0x0F620F540e2301bfC328eF9329425632c0fA8BDb,0x43854943E1A38A9E3e3399699E478dC07666e0e9,0x069024acB0c339e6EcfdE9Cc8571cb8Afdd5d8C0,0x53eD6a0bc4bf829809Ad8333235FFE13bdc67E16], privateManagerAddress: 0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e, signer: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+contracts-1  | 2026-12-05T18:43:39.690667425Z 📊 RELAYER ID: 7
+contracts-1  | 2026-12-05T18:43:39.690668226Z ⏳ Granting RELAYER to 5 addresses (parallel)...
+contracts-1  | 2026-12-05T18:43:39.690669115Z ============================================================
+contracts-1  | 2026-12-05T18:43:39.690669988Z ✅ Relayer authorization completed — 5 grants in 1 batch
+contracts-1  | 2026-12-05T18:43:39.690670873Z   ✓ 0x81f76fAd1A57eC5de5e2cE3AfB96f7EcF2785d5A
+contracts-1  | 2026-12-05T18:43:39.690671772Z   ✓ 0x0F620F540e2301bfC328eF9329425632c0fA8BDb
+contracts-1  | 2026-12-05T18:43:39.690673879Z   ✓ 0x43854943E1A38A9E3e3399699E478dC07666e0e9
+contracts-1  | 2026-12-05T18:43:39.690674765Z   ✓ 0x069024acB0c339e6EcfdE9Cc8571cb8Afdd5d8C0
+contracts-1  | 2026-12-05T18:43:39.690677102Z   ✓ 0x53eD6a0bc4bf829809Ad8333235FFE13bdc67E16
+contracts-1  | 2026-12-05T18:43:39.690678003Z 📋 Public Manager Address: 0x3d180D57b39D873E6B64D3d02D6F013987Fcf9fc
+contracts-1  | 2026-12-05T18:43:39.690678940Z 📝 Public Relayer Public Chain Addresses to add: 5
+contracts-1  | 2026-12-05T18:43:39.690679811Z ✓    0x05919280412e9AC4dDB25681C56ABc7DfEe39db6
+contracts-1  | 2026-12-05T18:43:39.690680658Z ✓    0x6fD02Bde43c7fd92f3f85e60A4cc5eFD731B7F0c
+contracts-1  | 2026-12-05T18:43:39.690681520Z ✓    0xAFCf037EEb5308C1fa98A92ECB775813cA34DbA7
+contracts-1  | 2026-12-05T18:43:39.690682391Z ✓    0x073a7a4e9F4c511C0A4C75604b60799c55cBD29C
+contracts-1  | 2026-12-05T18:43:39.690683217Z ✓    0x18786e7c1D966995Ec18BC313466ab81fBdcF408
+contracts-1  | 2026-12-05T18:43:39.690684061Z 👤 Public Relayer Public Signer Address: 0xec37113Ab9d56267CD2Eca1A0b3929CBb012fB83
+contracts-1  | 2026-12-05T18:43:39.690684958Z ============================================================
+contracts-1  | 2026-12-05T18:43:39.690685907Z 📊 Granting RELAYER to Public Relayer Public Chain Addresses: [0x05919280412e9AC4dDB25681C56ABc7DfEe39db6,0x6fD02Bde43c7fd92f3f85e60A4cc5eFD731B7F0c,0xAFCf037EEb5308C1fa98A92ECB775813cA34DbA7,0x073a7a4e9F4c511C0A4C75604b60799c55cBD29C,0x18786e7c1D966995Ec18BC313466ab81fBdcF408], publicManagerAddress: 0x3d180D57b39D873E6B64D3d02D6F013987Fcf9fc, signer: 0xec37113Ab9d56267CD2Eca1A0b3929CBb012fB83
+contracts-1  | 2026-12-05T18:43:39.690687229Z 📊 RELAYER ID: 3
+contracts-1  | 2026-12-05T18:43:39.690688011Z ⏳ Granting RELAYER to 5 addresses (parallel)...
+contracts-1  | 2026-12-05T18:43:39.690688826Z ============================================================
+contracts-1  | 2026-12-05T18:43:39.690689675Z ✅ Relayer authorization completed — 5 grants in 1 batch
+contracts-1  | 2026-12-05T18:43:39.690690870Z   ✓ 0x05919280412e9AC4dDB25681C56ABc7DfEe39db6
+contracts-1  | 2026-12-05T18:43:39.690691989Z   ✓ 0x6fD02Bde43c7fd92f3f85e60A4cc5eFD731B7F0c
+contracts-1  | 2026-12-05T18:43:39.690693118Z   ✓ 0xAFCf037EEb5308C1fa98A92ECB775813cA34DbA7
+contracts-1  | 2026-12-05T18:43:39.690694195Z   ✓ 0x073a7a4e9F4c511C0A4C75604b60799c55cBD29C
+contracts-1  | 2026-12-05T18:43:39.690695345Z   ✓ 0x18786e7c1D966995Ec18BC313466ab81fBdcF408
+contracts-1  | 2026-12-05T18:43:39.690696463Z 📋 Private Manager Address: 0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e
+contracts-1  | 2026-12-05T18:43:39.690697760Z 📝 Private Relayer Private Chain Addresses to add: 5
+contracts-1  | 2026-12-05T18:43:39.690698917Z    ✓ 0x543eaa0d912D23b979043D3d698A11805055Ace7
+contracts-1  | 2026-12-05T18:43:39.690700069Z    ✓ 0x5B1D0648D20cd3C53D713d23FAfD6bE8c6Df4F40
+contracts-1  | 2026-12-05T18:43:39.690701169Z    ✓ 0x1d9111465d0795F6C9683dB6F089DAFFE21eCCE1
+contracts-1  | 2026-12-05T18:43:39.690702300Z    ✓ 0x5599b056D0892B558147678668EF194230DAEEaB
+contracts-1  | 2026-12-05T18:43:39.690703613Z    ✓ 0xdDe9B25cDf44E0571A721546bf7B4518eDF74DB5
+contracts-1  | 2026-12-05T18:43:39.690704649Z 👤 Private Relayer Signer Address: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+contracts-1  | 2026-12-05T18:43:39.690705713Z ============================================================
+contracts-1  | 2026-12-05T18:43:39.690707112Z 📊 Granting RELAYER to Private Relayer Private Chain Addresses: [0x543eaa0d912D23b979043D3d698A11805055Ace7,0x5B1D0648D20cd3C53D713d23FAfD6bE8c6Df4F40,0x1d9111465d0795F6C9683dB6F089DAFFE21eCCE1,0x5599b056D0892B558147678668EF194230DAEEaB,0xdDe9B25cDf44E0571A721546bf7B4518eDF74DB5], privateManagerAddress: 0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e, signer: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+contracts-1  | 2026-12-05T18:43:39.690710343Z 📊 RELAYER ID: 7
+contracts-1  | 2026-12-05T18:43:39.690711282Z ⏳ Granting RELAYER to 5 addresses (parallel)...
+contracts-1  | 2026-12-05T18:43:39.690712231Z ============================================================
+contracts-1  | 2026-12-05T18:43:39.690713282Z ✅ Relayer authorization completed — 5 grants in 1 batch
+contracts-1  | 2026-12-05T18:43:39.690714405Z   ✓ 0x543eaa0d912D23b979043D3d698A11805055Ace7
+contracts-1  | 2026-12-05T18:43:39.690715503Z   ✓ 0x5B1D0648D20cd3C53D713d23FAfD6bE8c6Df4F40
+contracts-1  | 2026-12-05T18:43:39.690716724Z   ✓ 0x1d9111465d0795F6C9683dB6F089DAFFE21eCCE1
+contracts-1  | 2026-12-05T18:43:39.690717740Z   ✓ 0x5599b056D0892B558147678668EF194230DAEEaB
+contracts-1  | 2026-12-05T18:43:39.690718812Z   ✓ 0xdDe9B25cDf44E0571A721546bf7B4518eDF74DB5
+contracts-1  | 2026-12-05T18:43:39.690719929Z Relayer A authorization completed successfully
+contracts-1  | 2026-12-05T18:43:39.692409636Z 🔍 Auditing relayer roles for A (PN side)...
+contracts-1  | 2026-12-05T18:43:41.399207244Z 
+contracts-1  | 2026-12-05T18:43:41.399239949Z Relayer-role audit (RELAYER):
+contracts-1  | 2026-12-05T18:43:41.399281908Z   Scope:                PN (own chain)
+contracts-1  | 2026-12-05T18:43:41.399285218Z   Privacy node:         A
+contracts-1  | 2026-12-05T18:43:41.399294694Z   AccessManager:        0xB7f8BC63BbcaD18155201308C8f3540b07f84F5e
+contracts-1  | 2026-12-05T18:43:41.399303066Z   Block range scanned:  112 → 245  (source: env, PRIVACY_NODE_A_STARTING_BLOCK)
+contracts-1  | 2026-12-05T18:43:41.399324004Z   Role ID:              7
+contracts-1  | 2026-12-05T18:43:41.399375729Z   Expected (CTS):       10
+contracts-1  | 2026-12-05T18:43:41.399380000Z   On-chain holders:     10
+contracts-1  | 2026-12-05T18:43:41.399381464Z   OK / MISSING / UNEXPECTED: 10 / 0 / 0
+contracts-1  | 2026-12-05T18:43:41.399382768Z 
+contracts-1  | 2026-12-05T18:43:41.399384274Z   ✅ AUDIT PASSED — every CTS-expected wallet holds RELAYER and no extras.
+contracts-1  | 2026-12-05T18:43:41.399390035Z 
+contracts-1  | 2026-12-05T18:43:41.417418158Z    ⏱  audit:pn:roles (PN A) took 2s
+contracts-1  | 2026-12-05T18:43:41.419022391Z 🔍 Auditing relayer roles for A (PC side)...
+contracts-1  | 2026-12-05T18:43:43.493793947Z 
+contracts-1  | 2026-12-05T18:43:43.493824039Z Relayer-role audit (RELAYER):
+contracts-1  | 2026-12-05T18:43:43.493826182Z   Scope:                Public Chain (per-PN AccessManager)
+contracts-1  | 2026-12-05T18:43:43.493827631Z   Privacy node:         A
+contracts-1  | 2026-12-05T18:43:43.493829069Z   AccessManager:        0x3d180D57b39D873E6B64D3d02D6F013987Fcf9fc
+contracts-1  | 2026-12-05T18:43:43.493830279Z   Block range scanned:  27096928 → 27097113  (source: env, PRIVACY_NODE_A_PUBLIC_CHAIN_STARTING_BLOCK)
+contracts-1  | 2026-12-05T18:43:43.493832180Z   Role ID:              3
+contracts-1  | 2026-12-05T18:43:43.493847345Z   Expected (CTS):       5
+contracts-1  | 2026-12-05T18:43:43.493848513Z   On-chain holders:     5
+contracts-1  | 2026-12-05T18:43:43.493849483Z   OK / MISSING / UNEXPECTED: 5 / 0 / 0
+contracts-1  | 2026-12-05T18:43:43.493850421Z 
+contracts-1  | 2026-12-05T18:43:43.493851279Z   ✅ AUDIT PASSED — every CTS-expected wallet holds RELAYER and no extras.
+contracts-1  | 2026-12-05T18:43:43.493852295Z 
+contracts-1  | 2026-12-05T18:43:43.512494870Z    ⏱  audit:pc:roles (A) took 2s
+contracts-1  | 2026-12-05T18:43:43.512688137Z Authorization process 1220 completed successfully (1/1)
+contracts-1  | 2026-12-05T18:43:43.513067155Z 🎉 All relayer authorizations completed successfully!
+contracts-1  | 2026-12-05T18:43:43.513071749Z Waiting for Node.js process 10 to complete...

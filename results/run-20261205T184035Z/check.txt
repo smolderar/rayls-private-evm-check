@@ -1,0 +1,23 @@
+Rayls Sovereign private EVM check: results re-derived from saved files
+
+PLAN
+  PASS     PLAN.md sha256 = recorded hash     b807a5b22508... recorded in tx 0xb9c9abddcf... at 2026-12-04T19:26:10Z
+
+run-20261205T184035Z
+  PASS     T1 separate chain, zero gas price  chain id 12345, gas price 0, base fee 0
+  PASS     T3 verify: 100 minted = 100 locked public supply 100.0, Sovereign locked 100.0
+  PASS     T2 zero-balance account sends      status 0x1, effective gas price 0, native balance before/after 0/0
+  PASS     T4 unregistered teleport stopped   tx status 0x0, revert 0x7c5e32d0, locked 0, public mirror balance 0
+  PASS     T5 10 DEMO locked -> 10 minted     public mint tx 0x80f754d23700..., supply 110.0 = locked 110.0, seen by 4 s after the Sovereign block (3 s polling)
+  PASS     T6 4 burned -> 4 unlocked          burn log found, released 4.0, supply 106.0 = locked 106.0
+  PASS     public supply = Sovereign locked   100=100 / 110=110 / 106=106 (T3 / T5 / T6)
+  PASS     T7 Sovereign txs on public RPC     165 hashes saved, 165 checked, 0 found
+  PASS     T7 controls                        public tx on public: found, on Sovereign: not-found, Sovereign tx on Sovereign: found
+  INFO     test wallet USDr spent             14.24267 (blocks 27096776 -> 27097380)
+  SKIP     manifest                           no SHA256SUMS in this run folder
+
+SUMMARY
+  run                      T5 seen by     T7 found/checked  T4 revert   USDr spent
+  run-20261205T184035Z     4 s            0/165             0x7c5e32d0  14.24267
+
+ALL CHECKS PASS

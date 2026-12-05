@@ -1,0 +1,9 @@
+Tamper test on run-20261205T184035Z
+  CAUGHT      public supply after T5 changed 110 -> 111  (T5 10 DEMO locked -> 10 minted     public mint tx 0x80f754d2)
+  CAUGHT      one Sovereign tx reported found on public  (T7 Sovereign txs on public RPC     165 hashes saved, 165 che)
+  CAUGHT      T4 failed tx edited to succeed  (T4 unregistered teleport stopped   tx status 0x1, revert 0x7)
+  CAUGHT      T2 gas price edited to non-zero  (T2 zero-balance account sends      status 0x1, effective gas)
+  CAUGHT      T6 burn amount edited 4 -> 5  (T6 4 burned -> 4 unlocked          burn log missing, release)
+  CAUGHT      one saved Sovereign tx hash removed  (T7 Sovereign txs on public RPC     164 hashes saved, 165 che)
+  CAUGHT      one byte changed in a raw log (manifest)  (SHA256SUMS                         27 files, mismatched: ste)
+7 of 7 edits caught
