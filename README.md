@@ -2,6 +2,10 @@
 
 A reproducible check of a private EVM chain (Rayls Sovereign) and its route to the Rayls Public Chain testnet. It runs on a fresh GitHub Actions runner using the official `rayls` CLI ([raylsnetwork/rayls-sovereign-cli](https://github.com/raylsnetwork/rayls-sovereign-cli)).
 
+The written answer and the video built on these runs (6 Dec 2026, UTC):
+- Article: [What is a private EVM blockchain, and who offers one?](https://medium.com/@halfgamerar/what-is-a-private-evm-blockchain-and-who-offers-one-b63299116e4e) (Medium)
+- Video: [What is a private EVM blockchain, and who offers one?](https://youtu.be/Wl-YbyIx9fE) (YouTube)
+
 - Plan, written before the first run: [PLAN.md](PLAN.md). Its hash is recorded on the Rayls testnet: [results/plan-hash.txt](results/plan-hash.txt).
 - Script: [scripts/run-checks.sh](scripts/run-checks.sh)
 - Workflow: [.github/workflows/sovereign-check.yml](.github/workflows/sovereign-check.yml)
